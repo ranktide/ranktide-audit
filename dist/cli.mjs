@@ -30,7 +30,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 	enumerable: true
 }) : target, mod));
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
 function getEnumValues(entries) {
 	const numericValues = Object.values(entries).filter((v) => typeof v === "number");
 	return Object.entries(entries).filter(([k, _]) => numericValues.indexOf(+k) === -1).map(([_, v]) => v);
@@ -565,7 +565,7 @@ function constantCatch(value) {
 	return fn;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
 var _a$1;
 var _zodDesc = {
 	value: void 0,
@@ -672,7 +672,7 @@ function config(newConfig) {
 	return globalConfig;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
 function _getMessage() {
 	const internals = this._zod;
 	internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -787,7 +787,7 @@ function formatError(error, mapper = (issue) => issue.message) {
 	return fieldErrors;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
 	return {
 		callee: params?.callee ?? callee,
@@ -990,7 +990,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
 	return _safeParseAsync(_Err)(schema, value, _ctx);
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
 /**
 * @deprecated CUID v1 is deprecated by its authors due to information leakage
 * (timestamps embedded in the id). Use {@link cuid2} instead.
@@ -1062,7 +1062,7 @@ var boolean$1 = /^(?:true|false)$/i;
 var lowercase = /^[^A-Z]*$/;
 var uppercase = /^[^a-z]*$/;
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /*@__PURE__*/ $constructor("$ZodCheck", (inst, def) => {
 	var _a;
 	inst._zod ?? (inst._zod = {});
@@ -1358,7 +1358,7 @@ var $ZodCheckOverwrite = /*@__PURE__*/ $constructor("$ZodCheckOverwrite", (inst,
 	};
 });
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
 var Doc = class {
 	constructor(args = [], closed = {}) {
 		this.content = [];
@@ -1392,14 +1392,14 @@ var Doc = class {
 	}
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
 var version$1 = {
 	major: 4,
 	minor: 6,
 	patch: 7
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
 var $ZodType = /*@__PURE__*/ $constructor("$ZodType", (inst, def) => {
 	var _a;
 	inst ?? (inst = {});
@@ -2790,7 +2790,7 @@ function handleRefineResult(result, payload, input, inst) {
 	}
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
 	constructor() {
 		super(`Cannot parse a reference cycle that closes through a transform`);
@@ -3043,7 +3043,7 @@ function isBackEdge(ctx, value) {
 	return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
 var error = () => {
 	const Sizable = {
 		string: {
@@ -3151,7 +3151,7 @@ function en_default() {
 	return { localeError: error() };
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
 var _a;
 var $ZodRegistry = class {
 	constructor() {
@@ -3198,7 +3198,7 @@ function registry() {
 (_a = globalThis).__zod_globalRegistry ?? (_a.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
 	if (def.checks) def.checks = [...def.checks];
 	return def;
@@ -3707,7 +3707,7 @@ function _check(fn, params) {
 	return ch;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
 	for (const source of sources) for (const key of Reflect.ownKeys(source)) if (Object.prototype.propertyIsEnumerable.call(source, key)) assignProp(target, key, source[key]);
 	return target;
@@ -4151,7 +4151,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
 	return finalize(ctx, schema);
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
 	if (agg[key] === void 0 || value > agg[key]) agg[key] = value;
 };
@@ -4599,7 +4599,7 @@ var optionalProcessor = (schema, ctx, _json, params) => {
 	seen.ref = def.innerType;
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
 	Object.defineProperty(proto, key, {
@@ -4649,7 +4649,7 @@ var initializer = (inst, issues) => {
 };
 var ZodRealError = /*@__PURE__*/ $constructor("ZodError", initializer, void 0, { Parent: Error });
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
 var parse = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -4663,7 +4663,7 @@ var safeDecode = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
+//#region node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
 	if (!globalConfig.localeError) config(en_default());
 }
@@ -5543,15 +5543,18 @@ function superRefine(fn, params) {
 }
 //#endregion
 //#region packages/ranktide-audit/package.json
-var version = "0.1.1";
+var version = "0.1.2";
 /**
 * The terminal command that runs the audit CLI with `args` against the app
-* at `server`, downloading it from `download`. On a white-label workspace's
-* own domain the download comes from that domain, so the command names no
-* product. `--server` is added only when the server isn't the default.
+* at `server`, downloading it from `download`. From Ranktide's own app it
+* runs the npm package. On a white-label workspace's own domain or a
+* self-hosted instance the download comes from that origin, so the command
+* names no product. `--server` is added only when the server isn't the
+* default.
 */
 function auditCliCommand(server, args, download = server) {
-	return `npx ${download}/downloads/audit-cli-${version}.tgz ${args}${server === "https://app.ranktide.io" ? "" : ` --server ${server}`}`;
+	const flag = server === "https://app.ranktide.io" ? "" : ` --server ${server}`;
+	return `npx ${download === "https://app.ranktide.io" ? `ranktide-audit@${version}` : `${download}/downloads/audit-cli-${version}.tgz`} ${args}${flag}`;
 }
 //#endregion
 //#region src/shared/audit-limits.ts
@@ -5679,7 +5682,7 @@ function isAuditablePageUrl(url, sitePlatform) {
 	return !(sitePlatform === "shopify" && SHOPIFY_NON_PAGE_PATHS.test(parsed.pathname));
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/remeda@2.33.6/node_modules/remeda/dist/purryOrderRules-4JgY6z4X.js
+//#region node_modules/.pnpm/remeda@2.33.6/node_modules/remeda/dist/purryOrderRules-4JgY6z4X.js
 var e = {
 	asc: (e, t) => e > t,
 	desc: (e, t) => e < t
@@ -5705,7 +5708,7 @@ function i(t) {
 }
 var a = (e) => typeof e == `function` && e.length === 1;
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/remeda@2.33.6/node_modules/remeda/dist/sortBy.js
+//#region node_modules/.pnpm/remeda@2.33.6/node_modules/remeda/dist/sortBy.js
 function t(...t) {
 	return t$1(n, t);
 }
@@ -6294,7 +6297,7 @@ function summarizeStructuredData(blocks) {
 //#region src/server/lib/audit/crawl-page-analysis.ts
 async function analyzeCrawledHtml(input) {
 	const { url, statusCode, fetchClass, responseTimeMs, xRobotsTag, headerCanonicalUrl, crawlDepth, inSitemap, rateLimited = false, body, rawHtml, hstsHeader } = input;
-	const { analyzeHtml } = await import("./assets/page-analyzer-CT1iQug_.js");
+	const { analyzeHtml } = await import("./assets/page-analyzer-BvTgyGuy.js");
 	const analysis = analyzeHtml(body, url, statusCode, responseTimeMs);
 	const renderDiff = rawHtml === null ? void 0 : diffRenderedPage(analyzeHtml(rawHtml, url, statusCode, responseTimeMs), analysis);
 	const javascriptShell = analysis.javascriptShell === true;
@@ -6433,7 +6436,7 @@ function classifyFetch(statusCode, mitigated, bodySnippet) {
 	return "ok";
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/robots-parser@3.0.1/node_modules/robots-parser/Robots.js
+//#region node_modules/.pnpm/robots-parser@3.0.1/node_modules/robots-parser/Robots.js
 var require_Robots = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	/**
 	* Trims the white space from the start and end of the line.
@@ -6752,7 +6755,7 @@ var require_Robots = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = Robots;
 }));
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/robots-parser@3.0.1/node_modules/robots-parser/index.js
+//#region node_modules/.pnpm/robots-parser@3.0.1/node_modules/robots-parser/index.js
 var require_robots_parser = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var Robots = require_Robots();
 	module.exports = function(url, contents) {
@@ -6760,7 +6763,7 @@ var require_robots_parser = /* @__PURE__ */ __commonJSMin(((exports, module) => 
 	};
 }));
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/util.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/util.js
 var regexName = /* @__PURE__ */ new RegExp("^[:A-Za-z_\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Za-z_\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.\\d\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$");
 function getAllMatches(string, regex) {
 	const matches = [];
@@ -6800,7 +6803,7 @@ var criticalProperties = [
 	"prototype"
 ];
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/validator.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/validator.js
 var defaultOptions$1 = {
 	allowBooleanAttributes: false,
 	unpairedTags: []
@@ -7041,7 +7044,7 @@ function getPositionFromMatch(match) {
 	return match.startIndex + match[1].length;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/@nodable+entities@2.1.1/node_modules/@nodable/entities/src/entities.js
+//#region node_modules/.pnpm/@nodable+entities@2.1.1/node_modules/@nodable/entities/src/entities.js
 /**
 * Basic Latin & Special Characters
 * @type {Record<string, string>}
@@ -8175,7 +8178,7 @@ var COMMON_HTML = {
 	frac34: "¾"
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/@nodable+entities@2.1.1/node_modules/@nodable/entities/src/EntityDecoder.js
+//#region node_modules/.pnpm/@nodable+entities@2.1.1/node_modules/@nodable/entities/src/EntityDecoder.js
 var SPECIAL_CHARS = /* @__PURE__ */ new Set("!?\\\\/[]$%{}^&*()<>|+");
 /**
 * Validate that an entity name contains no dangerous characters.
@@ -8568,7 +8571,7 @@ var EntityDecoder = class {
 	}
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/OptionsBuilder.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/OptionsBuilder.js
 var defaultOnDangerousProperty = (name) => {
 	if (DANGEROUS_PROPERTY_NAMES.includes(name)) return "__" + name;
 	return name;
@@ -8694,7 +8697,7 @@ var buildOptions = function(options) {
 	return built;
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/xmlNode.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/xmlNode.js
 var METADATA_SYMBOL$1;
 if (typeof Symbol !== "function") METADATA_SYMBOL$1 = "@@xmlMetadata";
 else METADATA_SYMBOL$1 = Symbol("XML Node Metadata");
@@ -8723,7 +8726,7 @@ var XmlNode = class {
 	}
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/xml-naming@0.1.0/node_modules/xml-naming/src/index.js
+//#region node_modules/.pnpm/xml-naming@0.1.0/node_modules/xml-naming/src/index.js
 /**
 * xml-naming
 * Validates XML Name productions as defined in the XML 1.0 and 1.1 specifications.
@@ -8757,7 +8760,7 @@ var getRegexes = (xmlVersion = "1.0") => xmlVersion === "1.1" ? regexes11 : rege
 */
 var qName = (str, { xmlVersion = "1.0" } = {}) => getRegexes(xmlVersion).qName.test(str);
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/DocTypeReader.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/DocTypeReader.js
 var DocTypeReader = class {
 	constructor(options, xmlVersion) {
 		this.suppressValidationErr = !options;
@@ -8980,7 +8983,7 @@ function validateEntityName(name, xmlVersion) {
 	else throw new Error(`Invalid entity name ${name}`);
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/anynum@1.0.0/node_modules/anynum/digitTable.js
+//#region node_modules/.pnpm/anynum@1.0.0/node_modules/anynum/digitTable.js
 /**
 * Flat lookup table: maps Unicode code point → ASCII digit (0-9).
 * Only decimal digit characters (Unicode category Nd) are included.
@@ -9065,7 +9068,7 @@ for (const zero of SCRIPT_ZEROS) for (let d = 0; d < 10; d++) {
 	else HIGH_MAP.set(cp, d);
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/anynum@1.0.0/node_modules/anynum/anynum.js
+//#region node_modules/.pnpm/anynum@1.0.0/node_modules/anynum/anynum.js
 var CHAR_0 = 48;
 var CHAR_9 = 57;
 var CHAR_MINUS = 45;
@@ -9162,7 +9165,7 @@ function anynum(str) {
 	return chars.join("");
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/strnum@2.4.0/node_modules/strnum/strnum.js
+//#region node_modules/.pnpm/strnum@2.4.0/node_modules/strnum/strnum.js
 var hexRegex = /^[-+]?0x[a-fA-F0-9]+$/;
 var binRegex = /^0b[01]+$/;
 var octRegex = /^0o[0-7]+$/;
@@ -9280,7 +9283,7 @@ function handleInfinity(str, num, options) {
 	}
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/ignoreAttributes.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/ignoreAttributes.js
 function getIgnoreAttributesFn(ignoreAttributes) {
 	if (typeof ignoreAttributes === "function") return ignoreAttributes;
 	if (Array.isArray(ignoreAttributes)) return (attrName) => {
@@ -9292,7 +9295,7 @@ function getIgnoreAttributesFn(ignoreAttributes) {
 	return () => false;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/path-expression-matcher@1.5.0/node_modules/path-expression-matcher/src/Expression.js
+//#region node_modules/.pnpm/path-expression-matcher@1.5.0/node_modules/path-expression-matcher/src/Expression.js
 /**
 * Expression - Parses and stores a tag pattern expression
 * 
@@ -9447,7 +9450,7 @@ var Expression = class {
 	}
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/path-expression-matcher@1.5.0/node_modules/path-expression-matcher/src/ExpressionSet.js
+//#region node_modules/.pnpm/path-expression-matcher@1.5.0/node_modules/path-expression-matcher/src/ExpressionSet.js
 /**
 * ExpressionSet - An indexed collection of Expressions for efficient bulk matching
 *
@@ -9620,7 +9623,7 @@ var ExpressionSet = class {
 	}
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/path-expression-matcher@1.5.0/node_modules/path-expression-matcher/src/Matcher.js
+//#region node_modules/.pnpm/path-expression-matcher@1.5.0/node_modules/path-expression-matcher/src/Matcher.js
 /**
 * MatcherView - A lightweight read-only view over a Matcher's internal state.
 *
@@ -10052,7 +10055,7 @@ var Matcher = class {
 	}
 };
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/OrderedObjParser.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/OrderedObjParser.js
 /**
 * Extract raw attributes (without prefix) from prefixed attribute map
 * @param {object} prefixedAttrs - Attributes with prefix from buildAttributesMap
@@ -10566,7 +10569,7 @@ function sanitizeName(name, options) {
 	return name;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/node2json.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/node2json.js
 var METADATA_SYMBOL = XmlNode.getMetaDataSymbol();
 /**
 * Helper function to strip attribute prefix from attribute map
@@ -10669,7 +10672,7 @@ function isLeafTag(obj, options) {
 	return false;
 }
 //#endregion
-//#region ../ranktide/node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/XMLParser.js
+//#region node_modules/.pnpm/fast-xml-parser@5.8.0/node_modules/fast-xml-parser/src/xmlparser/XMLParser.js
 var XMLParser = class {
 	constructor(options) {
 		this.externalEntities = {};

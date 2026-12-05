@@ -5,7 +5,7 @@ Run a Ranktide audit from your laptop or CI. The CLI reads your site and sends e
 You need Node.js 22.12 or newer and a Ranktide project. Copy the command under **Settings → Audit terminal access** to run the CLI once, or install it in your project to use the shorter commands below. Enter the code from your terminal in the browser and choose your workspace.
 
 ```sh
-npm install -D https://app.ranktide.io/downloads/audit-cli-0.1.1.tgz
+npm install -D ranktide-audit
 npx ranktide-audit login
 npx ranktide-audit https://example.com --project example.com
 ```
