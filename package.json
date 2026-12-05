@@ -1,0 +1,23 @@
+{
+  "name": "ranktide-audit",
+  "version": "0.1.1",
+  "description": "Run a site audit from your laptop or CI",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranktide/ranktide-audit.git"
+  },
+  "homepage": "https://ranktide.io/docs",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "bin": {
+    "ranktide-audit": "dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
